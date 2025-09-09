@@ -1,0 +1,220 @@
+
+   .hero-section {
+    background:url(./imges/header-bg.jpg);
+    height: 100vh;
+    position: relative;
+    color: white;
+  }
+  .hero{
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+  .hero1 {
+    position: relative;
+    z-index: 1;
+  }
+  .btn1 {
+    background-color: #f9b234;
+    color: white;
+    font-weight: bold;
+    border-radius: 50px;
+  }
+  /*<!-------------------end hero------------->*/
+section {
+    background-color: #f9f9f9;
+  }
+  
+  img {
+    transition: transform 0.3s ease;
+  }
+  
+  img:hover {
+    transform: scale(1.1);
+  }
+  .box {
+    background-color: #f9f9f9;
+    transition: all 0.3s ease-in-out;
+    border-radius: 8px;
+  }
+  
+  .box:hover {
+    background-color: #ffd000;
+    color: #000;
+    transform: translateY(-5px);
+  }
+  
+  /*------------------end sec---------------------------------*/
+.content-box {
+  overflow: hidden;
+  position: relative;
+  color: #000;
+  transition: transform 0.3s ease-in-out;
+  border-radius: 8px;
+}
+
+.content-box:hover {
+  transform: scale(1.02);
+}
+
+.overlay-yellow {
+  background-color: rgba(255, 200, 0, 0.85); 
+  z-index: 1;
+}
+
+.content-box h3,
+.content-box p {
+  z-index: 2;
+  position: relative;
+  color: #000;
+}
+
+
+.content-box {
+    position: relative;
+    overflow: hidden;
+    color: #000;
+    transition: transform 0.3s ease-in-out;
+    border-radius: 8px;
+  }
+  
+  .overlay-yellow {
+    background-color: rgba(255, 200, 0, 0.85);
+    z-index: 1;
+  }
+  
+  .content-box h3,
+  .content-box p {
+    z-index: 2;
+    position: relative;
+    color: #000;
+  }
+  
+  .hover-box {
+    position: relative;
+    cursor: pointer;
+  }
+  
+  .hover-box img {
+    transition: 0.5s ease;
+    display: block;
+  }
+  
+  .hover-text {
+    background: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: 0.5s ease;
+    color: white;
+    z-index: 2;
+  }
+  
+  .hover-box:hover img {
+    opacity: 0;
+  }
+  
+  .hover-box:hover .hover-text {
+    opacity: 1;
+  }
+/*---------end hover box---------*/
+  
+.counter {
+    font-size: 2.5rem;
+    color: #111;
+  }
+/*---------------------end counter------------*/
+.card {
+  background-color: #f9f9ff;
+  transition: all 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+.card:hover,
+.card.active {
+  background-color: #fbbc04;
+  color: #000;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover h5,
+.card:hover p,
+.card.active h5,
+.card.active p {
+  color: #000;
+}
+
+/*--------------------------*/
+.testimonial{
+  background-image:linear-gradient(rgba(25, 25, 26, 0.5), rgba(25, 25, 26, 0.5)),url(./imges/testimonial-bg.jpg);
+  background-size: cover;
+  height: 70vh;
+}
+.testimonial-card {
+    border-radius: 10px;
+  }
+  .brand-item {
+    transition: transform 0.3s ease;
+  }
+
+  .pp{
+    filter: pp(100%);
+    transition: filter 0.3s ease;
+  }
+
+  .brand-item:hover {
+    transform: scale(1.1);
+  }
+
+  .brand-item:hover .pp {
+    filter:pp(0%);
+  }
+/*----form--------*/
+  textarea.form-control {
+    resize: none;
+  }
+  .btn-warning {
+    border-radius: 25px;
+    font-weight: bold;
+  }
+
+  .hover-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  
+  .hover-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.5s ease;
+  }
+  
+  .hover-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 186, 0, 0.9); 
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px;
+    opacity: 0;
+    transition: 0.5s ease;
+  }
+  
+  .hover-container:hover img {
+    opacity: 0;
+  }
+  
+  .hover-container:hover .hover-text {
+    opacity: 1;
+  }
+  .counter {
+    font-size: 2.5rem;
+    color: #111;
+  }
